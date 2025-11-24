@@ -1,7 +1,14 @@
-import { Injectable } from "@nestjs/common";
-
-
+import { Injectable } from '@nestjs/common';
 
 @Injectable({})
+export class Authservice {
 
-export class Authservice {}
+login() {}
+
+
+signup() {}
+
+
+}
+
+
